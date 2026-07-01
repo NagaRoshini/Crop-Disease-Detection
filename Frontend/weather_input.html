@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Input - Crop Disease Detection</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="overlay">
+    <header>
+      <h1>🌾 Crop Disease Detection</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="weather_input.html" class="active">Predict</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="form-section">
+      <h2>Enter Weather and Crop Details</h2>
+      <form id="weatherForm" onsubmit="return predictDisease(event)">
+        <label for="crop">Crop Type:</label>
+        <select id="crop" required>
+          <option value="">--Select Crop--</option>
+          <option>Rice</option>
+          <option>Wheat</option>
+          <option>Cotton</option>
+          <option>Maize</option>
+          <option>Soybean</option>
+        </select>
+
+        <label for="temperature">Temperature (°C):</label>
+        <input type="number" id="temperature" placeholder="Enter temperature" required>
+
+        <label for="humidity">Humidity (%):</label>
+        <input type="number" id="humidity" placeholder="Enter humidity" required>
+
+        <label for="rainfall">Rainfall (mm):</label>
+        <input type="number" id="rainfall" placeholder="Enter rainfall" required>
+
+        <button type="submit" class="btn">Predict Disease</button>
+      </form>
+    </section>
+
+    
+  </div>
+  <footer>
+      <p>© 2025 Crop Disease Detection </p>
+    </footer>
+</body>
+</html>
